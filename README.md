@@ -6,9 +6,8 @@
 [![Colab](https://img.shields.io/badge/Runtime-Google%20Colab-F9AB00?logo=googlecolab&logoColor=white)](https://colab.research.google.com/)
 [![Status](https://img.shields.io/badge/Status-Research%20%2F%20Experimental-orange.svg)](#-current-boundaries)
 
-> **Note:** No project name was given in the source material, so I've used **CogniFusion** as a working title — swap it for whatever you'd like the repo to be called.
 
-This repository is centered on **one implementation file, `multimodal_early_fusion.py`** — a Colab-oriented Python workflow for exploring and combining four Alzheimer's-related modalities:
+ `multimodal_early_fusion.py`** — a Colab-oriented Python workflow for exploring and combining four Alzheimer's-related modalities:
 
 - 🗣️ **Speech**
 - 🧠 **EEG**
